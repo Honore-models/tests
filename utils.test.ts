@@ -1,3 +1,5 @@
-export function isEven(num: number): boolean{
-    return num % 2 === 0;
-}
+import { isEven } from "./utils";
+
+test("Checking if 4 is even", ()=>{
+    expect(isEven(4)).toBe(true)
+}) 
